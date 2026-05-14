@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# SSL certs (sensitive)
+backend/certs/server.key
+backend/certs/server.cert
+
+# RSA Keys (sensitive - auto-generated)
+backend/config/private.pem
+backend/config/public.pem
+
+# Uploads (user data)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build output
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
